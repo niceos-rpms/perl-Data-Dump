@@ -1,0 +1,98 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-data-dump:perl-data-dump:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "perl",
+      "perl(ExtUtils::MakeMaker)"
+    ],
+    "Requires": [
+      "perl"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Data-Dump@1.25-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "9a2f7074f9ae24f2cae98e6bc7d30dce8aa3499fa841ea17b3f532b208468707",
+  "metadata_format": 2,
+  "package_dir": "perl-Data-Dump",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Data-Dump.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Data-Dump-1.25.tar.gz",
+        "gost12": "870488b16698b1d7cee476c057bd58891816ec25d3642d433a63a3a6c0118396",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Data-Dump-1.25.tar.gz",
+        "remote_url": "https://www.cpan.org/authors/id/G/GA/GARU/Data-Dump-1.25.tar.gz",
+        "sha256": "a4aa6e0ddbf39d5ad49bddfe0f89d9da864e3bc00f627125d1bc580472f53fbd",
+        "size": 20912,
+        "token": "https://www.cpan.org/authors/id/G/GA/GARU/Data-Dump-1.25.tar.gz",
+        "wanted": "Data-Dump-1.25.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.25-1",
+    "gost12": "a723f6bfa9ea5eb1b99b88d195e1144d83e9ba8b17c3cb6de2083d3ab39edb9c",
+    "license": "Artistic-1.0-Perl",
+    "name_tag": "perl-Data-Dump",
+    "preprocessed_sha256": "0fe4c148bf304a933c936e3bdf34068aa16bf844d67e9e907b40249efe70d8c5",
+    "release": "1",
+    "sha256": "c476eda4339ffda25f6ae37f7061bd2fe6e65876d57eede02ab40fa189a83c9c",
+    "summary": "Pretty-print Perl data structures for debugging",
+    "url": "https://www.cpan.org/authors/id/G/GA/GARU/",
+    "version": "1.25"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "www.cpan.org"
+    ]
+  }
+}

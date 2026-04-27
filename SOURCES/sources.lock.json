@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "Data-Dump-1.25.tar.gz",
+      "gost12": "870488b16698b1d7cee476c057bd58891816ec25d3642d433a63a3a6c0118396",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Data-Dump-1.25.tar.gz",
+      "remote_url": "https://www.cpan.org/authors/id/G/GA/GARU/Data-Dump-1.25.tar.gz",
+      "sha256": "a4aa6e0ddbf39d5ad49bddfe0f89d9da864e3bc00f627125d1bc580472f53fbd",
+      "size": 20912,
+      "token": "https://www.cpan.org/authors/id/G/GA/GARU/Data-Dump-1.25.tar.gz",
+      "wanted": "Data-Dump-1.25.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Data-Dump",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.25-1",
+    "name": "perl-Data-Dump",
+    "release": "1",
+    "version": "1.25"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Data-Dump.spec",
+    "gost12": "a723f6bfa9ea5eb1b99b88d195e1144d83e9ba8b17c3cb6de2083d3ab39edb9c",
+    "preprocessed_sha256": "0fe4c148bf304a933c936e3bdf34068aa16bf844d67e9e907b40249efe70d8c5",
+    "sha256": "c476eda4339ffda25f6ae37f7061bd2fe6e65876d57eede02ab40fa189a83c9c"
+  }
+}

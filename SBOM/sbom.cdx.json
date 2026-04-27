@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.cpan.org/authors/id/G/GA/GARU/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Data-Dump",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Data-Dump"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.25-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "c476eda4339ffda25f6ae37f7061bd2fe6e65876d57eede02ab40fa189a83c9c"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "9a2f7074f9ae24f2cae98e6bc7d30dce8aa3499fa841ea17b3f532b208468707"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Data-Dump@1.25-1",
+      "type": "library",
+      "version": "1.25-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a4aa6e0ddbf39d5ad49bddfe0f89d9da864e3bc00f627125d1bc580472f53fbd"
+        }
+      ],
+      "name": "Data-Dump-1.25.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://www.cpan.org/authors/id/G/GA/GARU/Data-Dump-1.25.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Data-Dump-1.25.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.cpan.org/authors/id/G/GA/GARU/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Data-Dump",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Data-Dump"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.25-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "c476eda4339ffda25f6ae37f7061bd2fe6e65876d57eede02ab40fa189a83c9c"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "9a2f7074f9ae24f2cae98e6bc7d30dce8aa3499fa841ea17b3f532b208468707"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Data-Dump@1.25-1",
+      "type": "library",
+      "version": "1.25-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
